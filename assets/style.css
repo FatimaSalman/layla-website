@@ -1,0 +1,101 @@
+:root {
+  --plum: #5c2d60;
+  --plum-soft: #7a5a7e;
+  --cream: #fff9ec;
+  --gold: #e6bd5a;
+  --teal: #237f80;
+}
+
+body {
+  font-family: 'Cairo', 'Poppins', system-ui, sans-serif;
+  background: var(--cream);
+  color: #2d2235;
+}
+
+html[dir="ltr"] body { font-family: 'Poppins', 'Cairo', system-ui, sans-serif; }
+
+.site-nav {
+  background: linear-gradient(90deg, #4a2350, #6b3a6e);
+  box-shadow: 0 2px 12px rgba(0,0,0,.15);
+}
+.site-nav .navbar-brand { font-size: 1.15rem; }
+
+.hero {
+  background:
+    radial-gradient(circle at 20% 20%, #fde8c0 0, transparent 40%),
+    radial-gradient(circle at 80% 70%, #f9d6e4 0, transparent 45%),
+    var(--cream);
+}
+.hero-title { color: var(--plum); line-height: 1.25; }
+.hero-sub { color: var(--plum-soft); }
+.hero-badge {
+  background: #f6e7c2;
+  color: var(--plum);
+  font-weight: 600;
+  padding: .5rem 1rem;
+}
+.hero-frame {
+  padding: 12px;
+  background: #fff;
+  border: 6px solid var(--gold);
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(92,45,96,.18);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #3a2440;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+}
+.btn-gold:hover { background: #d9ab44; color: #2a1830; }
+
+.btn-teal {
+  background: var(--teal);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.btn-teal:hover { background: #1b6566; color: #fff; }
+
+.section-title { color: var(--plum); }
+
+.book-card {
+  border-radius: 22px;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(92,45,96,.18) !important;
+}
+.book-header {
+  height: 140px;
+  background: linear-gradient(135deg, #f6d9e8, #fde9b8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.book-header span {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--plum);
+  opacity: .6;
+}
+.book-cover { background: #fff; padding: 12px; }
+.book-cover img { border-radius: 12px; }
+.card-body { padding: 1.5rem; }
+
+.about-section { background: #fdf0d5; }
+.profile-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 6px solid #fff;
+}
+
+.site-footer {
+  background: #3d2444;
+  color: #f5e9f7;
+}
