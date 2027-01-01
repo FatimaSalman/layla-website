@@ -83,8 +83,21 @@ html[dir="ltr"] body { font-family: 'Poppins', 'Cairo', system-ui, sans-serif; }
   color: var(--plum);
   opacity: .6;
 }
-.book-cover { background: #fff; padding: 12px; }
-.book-cover img { border-radius: 12px; }
+.book-cover {
+  background: #fff;
+  padding: 12px;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.book-cover img {
+  max-height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
 .card-body { padding: 1.5rem; }
 
 .about-section { background: #fdf0d5; }
